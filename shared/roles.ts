@@ -1,0 +1,51 @@
+export const roles = [
+  [
+    "Kiwi",
+    "Full Stack Developer",
+    "09/2025 – 11/2026",
+    "Desarrollé servicios con NestJS y pantallas con Next.js para simplificar el inicio de sesión. También integré procesamiento en tiempo real y construí un panel en React para identificar transacciones fallidas.",
+    "I built NestJS services and Next.js screens to simplify sign-in. I also integrated real-time processing and built a React dashboard to identify failed transactions.",
+  ],
+  [
+    "Neostella",
+    "Senior Frontend Developer",
+    "07/2025 – 04/2026",
+    "En este rol de tiempo parcial definí patrones para componentes reutilizables con React y TypeScript. Revisé código, guié a otros desarrolladores y optimicé el renderizado.",
+    "In this part-time role, I defined patterns for reusable React and TypeScript components. I reviewed code, mentored developers and optimized rendering.",
+  ],
+  [
+    "Growth Acceleration Partners",
+    "Senior Full Stack Developer",
+    "02/2024 – 06/2025",
+    "Construí APIs REST con Node.js, NestJS y Prisma. Implementé caché con Redis en servicios de Ruby on Rails e integré modelos de lenguaje para automatizar tareas.",
+    "I built REST APIs with Node.js, NestJS and Prisma. I implemented Redis caching in Ruby on Rails services and integrated language models for task automation.",
+  ],
+  [
+    "Reverstar Consulting",
+    "Mid-Senior Full Stack Developer",
+    "02/2023 – 02/2024",
+    "Diseñé servicios con NestJS y MySQL, orienté decisiones sobre el manejo de estado en React y automaticé pruebas con Jest, Playwright y Cypress.",
+    "I designed NestJS and MySQL services, guided React state management decisions and automated tests with Jest, Playwright and Cypress.",
+  ],
+  [
+    "MercadoLibre Colombia",
+    "Software Engineer",
+    "01/2022 – 01/2023",
+    "Dividí funcionalidades de una aplicación en microfrontends, desarrollé endpoints en Go e implementé despliegues por etapas para limitar el impacto de cada cambio.",
+    "I split application features into micro-frontends, developed Go endpoints and implemented staged releases to limit the impact of each change.",
+  ],
+  [
+    "Vencindario",
+    "Full Stack Developer",
+    "01/2021 – 01/2022",
+    "Conecté interfaces de React con APIs en Ruby on Rails e integré el inicio de sesión con Google y Microsoft mediante OAuth.",
+    "I connected React interfaces to Ruby on Rails APIs and added Google and Microsoft sign-in with OAuth.",
+  ],
+  [
+    "Xtreme Hardware",
+    "Full Stack Developer",
+    "01/2017 – 01/2021",
+    "Desarrollé aplicaciones con React, Redux y Laravel, diseñé bases de datos y desplegué los servicios en servidores privados. También creé extensiones para Chrome.",
+    "I built React, Redux and Laravel applications, designed databases and deployed services on private servers. I also built Chrome extensions.",
+  ],
+];

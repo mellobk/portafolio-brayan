@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+*.log
+*.pyc
+.DS_Store
+publicado/
