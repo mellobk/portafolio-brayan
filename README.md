@@ -1,5 +1,7 @@
 # Brayan Manrique · Portafolio y tres demos
 
+**Autores**: Brayan Manrique ([@mellobk](https://github.com/mellobk)) y Laura Muñoz Perez ([@laump180](https://github.com/laump180)), coautora: dirección visual, UX y selección de contenidos.
+
 **Empieza aquí.** Extrae todo el ZIP antes de abrir los archivos. La web actual está en https://brayan-manrique-fullstack.laump180.chatgpt.site y sigue funcionando de forma independiente. Este paquete no se sincroniza con el sitio.
 
 ## Ver la versión actual sin instalar nada
