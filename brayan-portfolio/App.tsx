@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Editor } from "./Editor";
 import { roles } from "../shared/roles";
 import { Lab } from "../shared/Lab";
@@ -13,6 +13,14 @@ export function App({
   setEn: (x: boolean) => void;
 }) {
   const [menu, setMenu] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!menu) return;
+    const desktop = window.matchMedia("(min-width: 901px)");
+    const close = () => setMenu(false);
+    desktop.addEventListener("change", close);
+    return () => desktop.removeEventListener("change", close);
+  }, [menu]);
   const skills = [
     [
       "Frontend",
@@ -79,35 +87,60 @@ export function App({
   ];
   return (
     <>
+      <a href="#top" className="skip-link">
+        {t("Saltar al contenido", "Skip to content")}
+      </a>
       <header>
         <nav
+          aria-label={t("Navegación principal", "Main navigation")}
           className={menu ? "open" : ""}
-          onClick={(e) =>
-            setMenu((e.target as HTMLElement).matches(".menu") && !menu)
-          }
+          onKeyDown={(event) => {
+            if (menu && event.key === "Escape") {
+              setMenu(false);
+              toggle.current?.focus();
+            }
+          }}
+          onBlur={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget)) setMenu(false);
+          }}
+          onClick={(event) => {
+            if ((event.target as Element).closest("a")) setMenu(false);
+          }}
         >
           <a className="logo" href="#top" aria-label="Brayan Manrique">
             <span>&lt;</span> BM <span>/&gt;</span>
           </a>
-          <div className="row">
+          <button
+            ref={toggle}
+            type="button"
+            className="menu"
+            aria-controls="section-links"
+            aria-expanded={menu}
+            aria-label={menu ? t("Cerrar menú", "Close menu") : t("Abrir menú", "Open menu")}
+            onClick={() => setMenu((open) => !open)}
+          >
+            <span aria-hidden="true">{menu ? "×" : "☰"}</span>
+          </button>
+          <div className="row" id="section-links">
             <a href="#about">{t("Sobre mí", "About")}</a>
             <a href="#experience">{t("Experiencia", "Experience")}</a>
             <a href="#skills">{t("Tecnologías", "Skills")}</a>
             <a href="#cases">{t("Casos", "Case studies")}</a>
             <a href="#lab">{t("Proyectos", "Projects")}</a>
           </div>
-          <button id="lang" onClick={() => setEn(!en)}>
+          <button
+            id="lang"
+            aria-label={t("Cambiar a inglés", "Switch to Spanish")}
+            onClick={() => { setMenu(false); setEn(!en); }}
+          >
             {en ? "ES" : "EN"}
           </button>
           <a className="btn" href="#contact">
             {t("Contacto", "Contact")}
           </a>
-          <button className="menu" aria-label="Menu" aria-expanded={menu}>
-            ☰
-          </button>
         </nav>
       </header>
-      <main id="top">
+      <main id="top" tabIndex={-1}>
         <section className="hero">
           <div className="intro">
             <div className="eyebrow">
