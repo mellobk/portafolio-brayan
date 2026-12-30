@@ -333,6 +333,10 @@ export function App({
               LinkedIn
             </a>
           </div>
+          <p className="credits">
+            {t("Coautora:", "Co-author:")}{" "}
+            <a href="https://github.com/laump180">Laura Muñoz Perez</a>
+          </p>
         </footer>
       </main>
     </>

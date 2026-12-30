@@ -11,6 +11,10 @@
     "vite": "^7.3.8"
   },
   "name": "brayan-suite",
+  "contributors": [
+    "Brayan Manrique (https://github.com/mellobk)",
+    "Laura Muñoz Perez (https://github.com/laump180)"
+  ],
   "private": true,
   "type": "module",
   "scripts": {
